@@ -1,5 +1,8 @@
 [bootstrap.macos.defaults]
-'com.apple.dock' = { wvous-tl-corner = 2, wvous-tr-corner = 12, wvous-bl-corner = 10, wvous-br-corner = 4 }
+'com.apple.dock' = { mineffect = 'scale', minimize-to-application = 1, show-recents = 0, tilesize = 50, wvous-bl-corner = 10, wvous-br-corner = 4, wvous-tl-corner = 2, wvous-tr-corner = 12 }
+
+[bootstrap.settings.macos.dock]
+apps = ['/Applications/Microsoft Edge.app', '/Applications/Zed.app', '/Applications/iTerm.app']
 
 [bootstrap.macos.finder]
 preferred_view_style = 'list'
