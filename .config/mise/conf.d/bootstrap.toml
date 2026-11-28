@@ -1,5 +1,5 @@
 [bootstrap.repos]
-"~/.config/dotfiles" = { url = "git@github.com:arianrhodsandlot/dotfiles.git" }
+'~/.config/dotfiles' = { url = 'git@github.com:arianrhodsandlot/dotfiles.git' }
 
 [bootstrap.packages]
 'apt:git' = 'latest'

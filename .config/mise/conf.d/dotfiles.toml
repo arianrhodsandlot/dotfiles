@@ -12,6 +12,7 @@
 '~/.config/pnpm' = {}
 '~/.config/tmux' = {}
 '~/.config/topgrade' = {}
+'~/.config/vorssaint' = {}
 '~/.config/wezterm' = {}
 '~/.config/yt-dlp' = {}
 '~/.hushlogin' = {}

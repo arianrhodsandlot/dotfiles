@@ -1,7 +1,7 @@
 [settings]
 cache_prune_age = '1d'
-dotfiles.default_mode = "symlink"
-dotfiles.root = "~/.config/dotfiles"
+dotfiles.default_mode = 'symlink'
+dotfiles.root = '~/.config/dotfiles'
 experimental = true
 github_attestations = false
 minimum_release_age = '0s'

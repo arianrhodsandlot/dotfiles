@@ -1,5 +1,5 @@
 [bootstrap.macos.defaults]
-"com.apple.dock" = { wvous-tl-corner = 2, wvous-tr-corner = 12, wvous-bl-corner = 10, wvous-br-corner = 4 }
+'com.apple.dock' = { wvous-tl-corner = 2, wvous-tr-corner = 12, wvous-bl-corner = 10, wvous-br-corner = 4 }
 
 [bootstrap.macos.finder]
 preferred_view_style = 'list'
@@ -17,4 +17,4 @@ three_finger_drag = true
 'brew:zsh' = 'latest'
 
 [dotfiles]
-"~/.config/iterm2/com.googlecode.iterm2.plist" = {}
+'~/.config/iterm2/com.googlecode.iterm2.plist' = {}

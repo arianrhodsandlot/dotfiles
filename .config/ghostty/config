@@ -11,5 +11,4 @@ quick-terminal-autohide = true
 quick-terminal-position = top
 shell-integration-features = no-cursor,ssh-env,ssh-terminfo
 theme = Pro
-title = " "
 window-save-state = always
