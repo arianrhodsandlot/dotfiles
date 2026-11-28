@@ -442,7 +442,7 @@
 		<key>keyboardDebounceKeyWindows</key>
 		<string>0:5,1:5,3:5,5:5,11:5,13:5</string>
 		<key>keyboardDebounceWindowMs</key>
-		<integer>5</integer>
+		<integer>50</integer>
 		<key>killProcessCommandBarEnabled</key>
 		<true/>
 		<key>killProcessGroupRelated</key>
@@ -1435,7 +1435,7 @@
 		<key>screenshotWatermarkPresets</key>
 		<string>[]</string>
 		<key>screenshotWatermarkStyle</key>
-		<string>{"text":"","anchor":"bottomTrailing","size":0.3,"kind":"none","rotation":0,"color":"white","opacity":0.4}</string>
+		<string>{"color":"white","size":0.3,"anchor":"bottomTrailing","rotation":0,"text":"","opacity":0.4,"kind":"none"}</string>
 		<key>scrollHorizontalEnabled</key>
 		<false/>
 		<key>scrollHorizontalModifier</key>
