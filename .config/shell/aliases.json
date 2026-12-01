@@ -52,6 +52,7 @@
   "pwc": "playwright cli -s chrome",
   "pwe": "playwright cli -s msedge",
   "pwk": "playwright cli kill-all",
+  "pwo": "playwright cli open",
   "rf": "rm -rf",
   "s": "miniserve --index=index.html .",
   "sc": "scoop",
