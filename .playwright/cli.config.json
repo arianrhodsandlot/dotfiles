@@ -1,0 +1,10 @@
+{
+  "browser": {
+    "browserName": "chromium",
+    "launchOptions": {
+      "args": ["--start-maximized"],
+      "channel": "msedge",
+      "headless": false
+    }
+  }
+}

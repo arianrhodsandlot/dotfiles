@@ -16,4 +16,5 @@
 '~/.config/yt-dlp' = {}
 '~/.hushlogin' = {}
 '~/.inputrc' = {}
+'~/.playwright/cli.config.json' = {}
 '~/.zshrc' = {}
