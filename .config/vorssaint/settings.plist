@@ -143,6 +143,8 @@
 		<string></string>
 		<key>commandBarPositionOffset</key>
 		<string></string>
+		<key>commandBarRowShortcuts</key>
+		<string>{"app.bundle.com.apple.systempreferences":"command:34","app.bundle.dev.zed.Zed":"command:20","app.bundle.com.microsoft.edgemac":"command:19","app.bundle.com.googlecode.iterm2":"command:21","app.bundle.com.apple.finder":"command:14"}</string>
 		<key>commandBarShortcut</key>
 		<string>command:49</string>
 		<key>commandBarShortcutEnabled</key>
@@ -442,7 +444,7 @@
 		<key>keyboardDebounceKeyWindows</key>
 		<string></string>
 		<key>keyboardDebounceWindowMs</key>
-		<integer>80</integer>
+		<integer>60</integer>
 		<key>killProcessCommandBarEnabled</key>
 		<true/>
 		<key>killProcessGroupRelated</key>
@@ -1435,7 +1437,7 @@
 		<key>screenshotWatermarkPresets</key>
 		<string>[]</string>
 		<key>screenshotWatermarkStyle</key>
-		<string>{"anchor":"bottomTrailing","rotation":0,"size":0.3,"opacity":0.4,"kind":"none","color":"white","text":""}</string>
+		<string>{"color":"white","size":0.3,"anchor":"bottomTrailing","rotation":0,"kind":"none","text":"","opacity":0.4}</string>
 		<key>scrollHorizontalEnabled</key>
 		<false/>
 		<key>scrollHorizontalModifier</key>
