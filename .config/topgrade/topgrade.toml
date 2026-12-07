@@ -28,12 +28,12 @@ disable = [
   "pip3",
   "pnpm",
   "rustup",
+  "self_update",
   "tailscale",
   "tmux",
   "vim",
   "vite_plus",
 ]
-no_self_update = true
 notify_end = "never"
 pre_sudo = true
 
