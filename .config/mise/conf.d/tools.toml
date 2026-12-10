@@ -38,6 +38,6 @@ pnpm = { version = 'latest', lazy = true }
 python = { version = 'latest', lazy = true }
 rust = { version = 'latest', lazy = true }
 tealdeer = { version = 'latest', lazy = true }
-viteplus = { version = 'latest', lazy = true, lazy_bins = ['vp', 'vpr', 'vpx'] }
+vp = { version = 'latest', lazy = true, lazy_bins = ['vp', 'vpr', 'vpx'] }
 yq = { version = 'latest', lazy = true }
 yt-dlp = { version = 'latest', lazy = true }
