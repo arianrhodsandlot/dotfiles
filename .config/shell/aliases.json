@@ -64,7 +64,6 @@
   "tma": "tmux a",
   "tml": "tmux list-session",
   "tmk": "tmux kill-server",
-  "u": "topgrade",
   "v": "vim",
   "y": "yarn",
   "ya": "yarn add",
