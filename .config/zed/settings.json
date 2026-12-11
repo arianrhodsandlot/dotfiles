@@ -1,12 +1,4 @@
 {
-  "agent_servers": {
-    "codex-acp": {
-      "type": "registry"
-    },
-    "claude-acp": {
-      "type": "registry"
-    }
-  },
   "agent": {
     "default_model": {
       "effort": "max",
@@ -29,6 +21,14 @@
     "tool_permissions": {
       "default": "allow",
       "tools": {}
+    }
+  },
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    },
+    "codex-acp": {
+      "type": "registry"
     }
   },
   "auto_install_extensions": {
@@ -227,7 +227,25 @@
       "tab.active_background": "#121314",
       "tab.inactive_background": "#191a1b",
       "tab_bar.background": "#191a1b",
+      "terminal.ansi.black": "#000000",
+      "terminal.ansi.blue": "#0000ee",
+      "terminal.ansi.bright_black": "#7f7f7f",
+      "terminal.ansi.bright_blue": "#5c5cff",
+      "terminal.ansi.bright_cyan": "#00ffff",
+      "terminal.ansi.bright_green": "#00ff00",
+      "terminal.ansi.bright_magenta": "#ff00ff",
+      "terminal.ansi.bright_red": "#ff0000",
+      "terminal.ansi.bright_white": "#ffffff",
+      "terminal.ansi.bright_yellow": "#ffff00",
+      "terminal.ansi.cyan": "#00cdcd",
+      "terminal.ansi.green": "#00cd00",
+      "terminal.ansi.magenta": "#cd00cd",
+      "terminal.ansi.red": "#cd0000",
+      "terminal.ansi.white": "#e5e5e5",
+      "terminal.ansi.yellow": "#cdcd00",
       "terminal.background": "#191a1b",
+      "terminal.bright_foreground": "#ffffff",
+      "terminal.foreground": "#ffffff",
       "title_bar.background": "#191a1b",
       "title_bar.inactive_background": "#191a1b",
       "toolbar.background": "#121314"
@@ -256,7 +274,25 @@
       "tab.active_background": "#fff",
       "tab.inactive_background": "#fafafdff",
       "tab_bar.background": "#fafafdff",
+      "terminal.ansi.black": "#000000",
+      "terminal.ansi.blue": "#0000ee",
+      "terminal.ansi.bright_black": "#7f7f7f",
+      "terminal.ansi.bright_blue": "#5c5cff",
+      "terminal.ansi.bright_cyan": "#00ffff",
+      "terminal.ansi.bright_green": "#00ff00",
+      "terminal.ansi.bright_magenta": "#ff00ff",
+      "terminal.ansi.bright_red": "#ff0000",
+      "terminal.ansi.bright_white": "#ffffff",
+      "terminal.ansi.bright_yellow": "#ffff00",
+      "terminal.ansi.cyan": "#00cdcd",
+      "terminal.ansi.green": "#00cd00",
+      "terminal.ansi.magenta": "#cd00cd",
+      "terminal.ansi.red": "#cd0000",
+      "terminal.ansi.white": "#e5e5e5",
+      "terminal.ansi.yellow": "#cdcd00",
       "terminal.background": "#fafafd",
+      "terminal.bright_foreground": "#000000",
+      "terminal.foreground": "#000000",
       "title_bar.background": "#fafafd",
       "title_bar.inactive_background": "#fafafd",
       "toolbar.background": "#fff"
