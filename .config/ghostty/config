@@ -1,5 +1,5 @@
 background-blur-radius = 10
-background-opacity = 1
+background-opacity = 0.9
 confirm-close-surface = false
 cursor-style = block
 font-family = CodeNewRoman Nerd Font Mono
