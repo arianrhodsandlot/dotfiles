@@ -29,6 +29,7 @@ gh = { version = 'latest', lazy = true }
 herdr = { version = 'latest', lazy = true }
 lazygit = { version = 'latest', lazy = true }
 mole = { version = 'latest', lazy = true }
+mr-boxington = { version = 'latest', lazy = true }
 node = { version = 'latest', lazy = true }
 npm = { version = 'latest', lazy = true }
 oh-my-pi = { version = 'latest', lazy = true }
@@ -37,7 +38,7 @@ pi = { version = 'latest', lazy = true }
 playwright = { version = 'latest', lazy = true }
 pnpm = { version = 'latest', lazy = true }
 python = { version = 'latest', lazy = true }
-rust = { version = 'latest', lazy = true }
+rust = { version = 'latest', lazy = true, mr_boxington = true }
 tealdeer = { version = 'latest', lazy = true }
 vp = { version = 'latest', lazy = true, lazy_bins = ['vp', 'vpr', 'vpx'] }
 yq = { version = 'latest', lazy = true }
