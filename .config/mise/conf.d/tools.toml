@@ -12,6 +12,7 @@ starship = 'latest'
 topgrade = 'latest'
 zoxide = 'latest'
 
+'github:iOfficeAI/OfficeCLI' = { version = 'latest', lazy = true, lazy_bins = ['officecli'] }
 'npm:npm-check-updates' = { version = 'latest', lazy = true, lazy_bins = ['ncu'] }
 'npm:skills' = { version = 'latest', lazy = true, lazy_bins = ['skills'] }
 7zip = { version = 'latest', lazy = true }

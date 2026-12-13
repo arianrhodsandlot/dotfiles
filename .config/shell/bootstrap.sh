@@ -11,12 +11,13 @@ elif [ -d /home/linuxbrew/.linuxbrew/bin ]; then
   PATH=/home/linuxbrew/.linuxbrew/bin:$PATH
 fi
 PATH=/opt/bin:/opt/usr/bin:$PATH
-PATH=$HOME/.bin:$HOME/.local/bin:$DOTFILES_CONFIG_DIR/bin:$XDG_DATA_HOME/pnpm/bin:$HOME/.orbstack/bin:$PATH
+PATH=$HOME/.bin:$HOME/.local/bin:$DOTFILES_CONFIG_DIR/bin:$XDG_DATA_HOME/pnpm/bin:$PATH
 export PATH
 
 if type mise &>/dev/null; then
-  export MISE_CONFIG_DIR="$HOME/.config/dotfiles/.config/mise"
-  export MISE_DATA_DIR="$HOME/.local/share/mise"
+  export MISE_AUTO_ENV=true
+  export MISE_CONFIG_DIR="$DOTFILES_CONFIG_DIR/mise"
+  export MISE_DATA_DIR="$XDG_DATA_HOME/mise"
   if [[ "$OS" != "Windows_NT" ]]; then
     eval "$(mise activate $SHELL_NAME)"
     eval "$(mise completion $SHELL_NAME)"
@@ -26,7 +27,7 @@ if type mise &>/dev/null; then
 fi
 
 if type zoxide &>/dev/null; then
-  export _ZO_DATA_DIR="$HOME/.local/share/zoxide"
+  export _ZO_DATA_DIR="$XDG_DATA_HOME/zoxide"
   eval "$(zoxide init $SHELL_NAME)"
 fi
 
