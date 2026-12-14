@@ -60,6 +60,7 @@
   se = no --patch -S
   st = !$HOME/.config/dotfiles/.config/bin/peek
   sta = stash apply
+  std = stash drop
   stp = stash pop
   sts = stash
   sync = "!git pull && git fa && git cm && git pull && git delete-merged-branches"
