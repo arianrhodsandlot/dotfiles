@@ -29,7 +29,6 @@ gh = { version = 'latest', lazy = true }
 herdr = { version = 'latest', lazy = true }
 lazygit = { version = 'latest', lazy = true }
 mole = { version = 'latest', lazy = true }
-mr-boxington = { version = 'latest', lazy = true }
 node = { version = 'latest', lazy = true }
 npm = { version = 'latest', lazy = true }
 oh-my-pi = { version = 'latest', lazy = true }
