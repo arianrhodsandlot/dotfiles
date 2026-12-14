@@ -37,7 +37,7 @@ pi = { version = 'latest', lazy = true }
 playwright = { version = 'latest', lazy = true }
 pnpm = { version = 'latest', lazy = true }
 python = { version = 'latest', lazy = true }
-rust = { version = 'latest', lazy = true, mr_boxington = true }
+rust = { version = 'latest', lazy = true }
 tealdeer = { version = 'latest', lazy = true }
 vp = { version = 'latest', lazy = true, lazy_bins = ['vp', 'vpr', 'vpx'] }
 yq = { version = 'latest', lazy = true }
